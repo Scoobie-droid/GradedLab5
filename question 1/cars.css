@@ -1,0 +1,55 @@
+body {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+/* main headings */
+h1 {
+    border: 2px solid black;
+    display: table; 
+    margin: 20px auto 10px auto; 
+    padding: 10px 40px;
+}
+
+p {
+    border: 2px solid black;
+    display: table;
+    margin: 0 auto 20px auto;
+    padding: 5px 20px;
+    font-weight: bold;
+}
+
+/* container for car name and image */
+#car-info {
+    border: 2px solid black;
+    width: 400px;
+    height: 390px;
+    margin: 20px auto; 
+    padding: 20px;
+}
+
+#car-info h2 {
+    border: 2px solid black;
+    padding: 15px;
+    margin-top: 0;
+}
+
+#car-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#guess-ui {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#guess-btn {
+    padding: 3px 10px;
+    cursor: pointer;
+}
+
+#correct, #total {
+    font-weight: bold;
+}
